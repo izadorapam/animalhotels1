@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "izaaholi29@gmail.com",
+      "password": "1234",
+      "name": "Admin"
+    }
+  ],
+  "tutors": [
+    {
+      "nome": "Shara",
+      "email": "shara@gmail.com",
+      "telefone": "99999999959",
+      "id": "9178"
+    },
+    {
+      "id": "3daa",
+      "nome": "José",
+      "email": "josebezerra@gmail.com",
+      "telefone": "777777"
+    },
+    {
+      "id": "29aa",
+      "nome": "Izadora",
+      "email": "izaaholi29@gmail.com",
+      "telefone": "86999999999"
+    }
+  ],
+  "animals": [
+    {
+      "id": "63a5",
+      "nome": "Violetta",
+      "especie": "Cachorro",
+      "raca": "SRD",
+      "idade": "10",
+      "tutorId": "29aa"
+    },
+    {
+      "id": "29a5",
+      "nome": "Sansão",
+      "especie": "Gato",
+      "raca": "Siames",
+      "idade": "4",
+      "tutorId": "29aa"
+    }
+  ]
+}
